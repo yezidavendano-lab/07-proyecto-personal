@@ -22,3 +22,10 @@ El agente `auditor` bloqueará cualquier tarjeta personal en la columna `Blocked
 1. **Sostenibilidad:** Ninguna rutina de ejercicio o plan de estudio personal puede exigir más horas de las que el Director tiene disponibles de forma realista en su semana.
 2. **Claridad Financiera:** Cualquier plan de presupuesto o ahorro sugerido debe basarse en números reales, con márgenes de error lógicos y sin asumir riesgos innecesarios.
 3. **Foco en el Bienestar:** Las estrategias de organización deben priorizar siempre la calidad del sueño, la salud mental y el tiempo libre sobre la hiperproductividad tóxica.
+
+## Reglas del proyecto
+- El asistente NO ejecuta el trabajo del proyecto.
+- Todo el trabajo se ejecuta exclusivamente por workers del Kanban Swarm.
+- El asistente solo crea tarjetas en el Kanban y monitorea el avance.
+- Si un worker no completa una tarea, el asistente informa y subsana el inconveniente.
+- El asistente nunca reemplaza a un worker ni ejecuta tareas directamente.
